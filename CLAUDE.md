@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 NSchema.SqlServer is the SQL Server provider for [NSchema](https://github.com/nschema-org/NSchema), a schema-migration framework. It plugs SQL Server-specific implementations of NSchema's `IDatabaseIntrospector` (introspection) and `SqlDialect` (DDL rendering) into the host application via `NSchemaApplicationBuilder.UseSqlServer(...)`.
 
-Target framework: `net10.0`. C# `LangVersion=latest` with nullable reference types and `TreatWarningsAsErrors=true`. Requires **SQL Server 2016 SP1+** (views/routines use `CREATE OR ALTER`).
+Target frameworks: `net10.0` and `net11.0`. C# `LangVersion=latest` with nullable reference types and `TreatWarningsAsErrors=true`. Requires **SQL Server 2016 SP1+** (views/routines use `CREATE OR ALTER`).
 
 ## Commands
 
