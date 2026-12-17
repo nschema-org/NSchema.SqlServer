@@ -10,6 +10,16 @@ This package uses **lockstep major versioning** with the `NSchema.Core` package:
 
 As a consequence, breaking changes that are specific to this provider (rather than the core API) are signalled by a **minor version bump** rather than a major one, and called out explicitly in this changelog.
 
+## [5.9.0] - 2026-12-17
+
+### Added
+
+- **.NET 11 support.** The package now targets .NET 11 in addition to .NET 10.
+
+### Fixed
+
+- **`Microsoft.Data.SqlClient` is updated to 7.0.5**, clearing a known vulnerability in its `System.Security.Cryptography.Pkcs` dependency.
+
 ## [5.8.1] - 2026-08-12
 
 ### Fixed
@@ -145,6 +155,7 @@ First release of the SQL Server provider for NSchema, tracking NSchema 3.2.0 (an
 - `SqlServerSqlGenerator` implements `ISqlGenerator` to translates an NSchema `MigrationPlan` into T-SQL: bracket-quoted identifiers, `IDENTITY(seed, increment)`, persisted computed columns, `CREATE OR ALTER` views and routines, extended-property comments, and a folded `ALTER COLUMN` for paired type/nullability changes. Features SQL Server has no equivalent for raise a clear `NotSupportedException`.
 - `SqlType.Money`, `SqlType.Xml`, and `SqlType.RowVersion` extension helpers for SQL Server-specific column types.
 
+[5.9.0]: https://github.com/nschema-org/NSchema.SqlServer/compare/v5.8.1...v5.9.0
 [5.8.1]: https://github.com/nschema-org/NSchema.SqlServer/compare/v5.8.0...v5.8.1
 [5.8.0]: https://github.com/nschema-org/NSchema.SqlServer/compare/v5.7.0...v5.8.0
 [5.7.0]: https://github.com/nschema-org/NSchema.SqlServer/compare/v5.6.0...v5.7.0
